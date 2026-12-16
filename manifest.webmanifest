@@ -1,0 +1,30 @@
+{
+ "id": "./",
+ "name": "Daanish Daily Trivia",
+ "short_name": "Daanish",
+ "description": "Ten questions a day, one blooming flower.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f3f9e",
+ "theme_color": "#0f3f9e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
