@@ -1,8 +1,8 @@
 {
  "id": "./",
- "name": "Daanish Daily Trivia",
+ "name": "Daanish",
  "short_name": "Daanish",
- "description": "Ten questions a day, one blooming flower.",
+ "description": "Ten questions, one lesson and one challenge a day.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
